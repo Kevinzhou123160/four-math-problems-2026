@@ -1,0 +1,16 @@
+22 4852 625 Counter({'hull': 110, 'budget': 110, 'root': 11})
+n=22, doubled area=778, distinct classes=16, all records matched
+23 1180 157 Counter({'hull': 55, 'budget': 55, 'root': 1})
+n=23, doubled area=860, distinct classes=3, all records matched
+24 1180 157 Counter({'hull': 55, 'budget': 55, 'root': 1})
+n=24, doubled area=945, distinct classes=3, all records matched
+25 1180 157 Counter({'hull': 55, 'budget': 55, 'root': 1})
+n=25, doubled area=1034, distinct classes=6, all records matched
+26 1180 157 Counter({'hull': 55, 'budget': 55, 'root': 1})
+n=26, doubled area=1127, distinct classes=19, all records matched
+27 1180 157 Counter({'hull': 55, 'budget': 55, 'root': 1})
+n=27, doubled area=1224, distinct classes=36, all records matched
+28 1180 157 Counter({'hull': 55, 'budget': 55, 'root': 1})
+n=28, doubled area=1325, distinct classes=61, all records matched
+29 1180 157 Counter({'hull': 55, 'budget': 55, 'root': 1})
+n=29, doubled area=1430, distinct classes=83, all records matched

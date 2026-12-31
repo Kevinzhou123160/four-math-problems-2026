@@ -1,0 +1,22 @@
+name = "PowerRatios"
+defaultTargets = ["PowerRatio", "Density", "Verify"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[require]]
+name = "Arithmetic"
+git = "https://github.com/lsernau/abc-lean"
+rev = "6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+
+[[lean_lib]]
+name = "PowerRatio"
+
+[[lean_lib]]
+name = "Density"
+
+[[lean_lib]]
+name = "Verify"

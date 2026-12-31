@@ -1,0 +1,2 @@
+PASS. p < 20000000, last p=19999999, last n=1270607, checked 1270601 indices.
+Largest offset from floor(n/2) is 46 at n=420145.

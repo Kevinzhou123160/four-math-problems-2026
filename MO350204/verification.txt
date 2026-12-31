@@ -1,0 +1,21 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Arithmetic 6b1a33c1a32933e35fb9584b09ac00f74f4eea16
+
+Arithmetic source files in the recursively traced import tree matched the pinned checkout byte-for-byte: 604
+PowerRatio.disproof is the negation of the type in statements/mo-350204.lean (LTS commit 2a13c439d4d9d460dbccff65159e21e60401ab45), including all quantifiers. Text comparison ignores whitespace.
+
+Direct local Lean compilation using cached .olean dependencies on LEAN_PATH
+Three Arithmetic modules compiled with this run: Lib.Height.Lehmer, New.Corollaries.PowerSum.LowerBound, New.Corollaries.PowerSum.InjectivePolynomial.
+PowerRatio.lean  exit 0
+Density.lean  exit 0
+Verify.lean  exit 0
+
+'PowerSum.injective_pow_add_three_mul_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerRatio.three_not_representable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerRatio.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerRatio.every_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+leanchecker -v --fresh PowerRatio
+replaying PowerRatio with --fresh
+exit 0

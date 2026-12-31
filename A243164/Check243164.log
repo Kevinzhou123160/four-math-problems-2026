@@ -1,0 +1,4 @@
+test p<100000000; last p=99999989; last n=5761455; checked 5761449 indices
+i: largest least prime q=211 at n=1361090
+ii: largest least summand k=50 at n=5210580
+PASS; elapsed 6.60 seconds
